@@ -33,7 +33,7 @@
 
 ```bash
 # 1. Клонировать репозиторий
-git clone https://github.com/your-username/hn-crawler.git
+git clone https://github.com/your-username/crawler.git
 
 # 2. Установить зависимости
 poetry install
